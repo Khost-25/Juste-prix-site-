@@ -1,8 +1,0 @@
-{
-  "name": "justeprix-kinshasa",
-  "version": "2.0.0",
-  "private": true,
-  "description": "JustePrix Kinshasa : prix, boutique, comptes et abonnements",
-  "engines": { "node": ">=22" },
-  "scripts": { "start": "node server.js" }
-}
